@@ -1,4 +1,4 @@
 interface:
   display_name: "中文写作"
-  short_description: "从材料与句法形成近成稿草图，完成教材讲解、精简研究报告及防御性措辞处理"
-  default_prompt: "使用 $chinese-writing，根据当前材料和读者先形成第0版思想安排、第1版段落与标点骨架，经实际修订验收后再填充正文；按任务需要安排 Chat 协作与评测。"
+  short_description: "编写中文教材和研究报告，修改词条与图注，整理能核回原文的摘录"
+  default_prompt: "使用 $chinese-writing，根据读者和用途处理这份中文材料。整篇写作先做草图，局部改稿沿用已有术语，查阅用的片段要能单独读懂并核回出处。"

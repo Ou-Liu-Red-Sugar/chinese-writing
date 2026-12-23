@@ -1,28 +1,14 @@
 # 中文写作 · Chinese Writing
 
-面向中文教材、技术说明、notebook 和研究报告的写作 skill。先安排思想，再建立段落与句群骨架；经过具体审读和修订，最后填充成稿。
+**2.14.0** 增加了[词条与摘录](references/reference-reading.md)。读者可能按缩写查定义，翻到一张图，也可能把一节笔记单独交给 Agent。怎样让他从这里读懂关键一步，还能核回原文？可以看[矩阵的迹为什么画成圆圈](references/reference-reading.md#解释与署名)，或试着从[一份借阅月报](references/reference-reading.md#单独引用)查回两个容易混淆的数。
 
-现行版本 **2.13.3** 在句群与主干方法中明确[伪承接检查](references/sentence-construction.md#承接关系与伪承接)和[搭配核对](references/sentence-construction.md#搭配核对)：核对承接内容是否完整、连接词暗示的关系是否有据，以及主谓宾或共用成分是否相容，保留有用的引导与自然句式。[技术文档成稿校对](references/technical-document-style.md)按任务处理格式。案例自身是否自然成立继续沿[选材与详略](references/composition.md#2-选材与详略)核情境、动作来由及额外条件的理解成本；材料拼接造成的生硬回到选材处理。
-
-[真实样文的标点与句群校准](references/punctuation-profiles.md)保留五篇中文文章的固定版本、正文范围和初次测量；用实际句群解释数字，再在新材料中试写、审读和修订。统计辅助定位，不按符号数量判定文风，也不将这五篇当作中文总体的最佳比例。
-
-[作者引导](references/sentence-construction.md#6-教材语气与作者引导)继续与衔接词一起沿[完整讲解与适度从容](references/sentence-construction.md#完整讲解与适度从容)取舍，保留自然承接与共同视点，也允许内容直接展开。用户反馈、历史示范与修订分别记录在[校准材料](assets/sentence-calibration.md#七学习笔记的共同主语与讲述关系)。
-
-[Chat 协作](references/chat-collaboration.md)由 Codex 通过网页粘贴、上传和回收材料，不依赖 C2C。GitHub 链接按明确版本交付，并核对 Chat 实际读取的入口和方法范围。
-
-[常用衔接表达](references/sentence-construction.md#常用衔接表达)按关系提供候选，包括“如果／假如／要是／若”等常见说法；替换同时照顾语义、搭配与语气，重复设定也可以通过重组句群处理。中间说明写实或骨架修订后，沿[标点方法](references/sentence-construction.md#7-标点与第1版的交付)重新核顿号、分号和句界，不把早期占位的停顿直接冻结成稿。
-
-[句群重组方法](references/sentence-construction.md#从分句关系重组句群)继续从信息关系和前句留下的阅读期待出发，安排后句、句式和停顿，补足小词承担的情态、动作进展与语气，并通过整段连读把握[完整讲解与适度从容](references/sentence-construction.md#完整讲解与适度从容)。资料工作分为[取材与深挖](references/workflow.md#取材与深挖)：取材服务第0版和第1版草图，第1版正式交出并接收后，再按草图需要深挖原件、数据、条件和计算。
-
-标题仍规定全篇主线，[开篇方法](references/openings.md)负责接题、点题与后文接续。早期把尚待深查的内容留作资料需求，不预写未经核实的结论；深挖发现材料不支持原安排时，修订草图。事实核验在最终定稿前完成。
-
-全篇文气仍在第0版统筹：主体接住疑问、逐步推进，转进有材料与认识上的来由，末尾完成题意。详略、节奏和语气纳入同一安排；第1版再落实段落、衔接与标点。方法见[全篇次序](references/composition.md#3-全篇次序)与[选材详略](references/composition.md#2-选材与详略)。
-
-早期草图保持阶段边界：第0版安排思想，第1版写定起句、衔接和标点，以具体语义占位安排中间内容；首次就写成的全文不能改称第1版草图，须先退回阶段任务。经过实际反馈形成的最终草图才可以没有空缺。具体见[阶段接收检查](references/workflow.md#阶段接收检查)。
-
-两类审查按内容成熟度调用，专业意见处理后由文字角色最后定稿，包括解释层次和数字显示精度。文字首判先读稿件，保存意见后再看作者的安排理由，避免用作者意图补足正文缺口。阶段与分工见[专项检查](references/specialist-checks.md)。
-
-篇章、句法与标点方法沿主要文献的集中研读结果：先安排读者依次理解什么，再用材料、次序和详略突出重要关系。连接词帮助读者把握关系、语气和推进节奏，即使省去仍能理解，也可以保留或补入使行文更自然的连接；普通连接词后不自动加逗号。真实阅读范围、来源局限和方法采用见 [文献记录](references/literature.md)。
+| 手头的任务 | 从哪里开始 |
+|---|---|
+| 写教材、学习笔记或技术说明 | [开篇](references/openings.md)与[篇章编排](references/composition.md)安排材料、草图、解释次序和详略 |
+| 修改句子和前后文 | [句子组成](references/sentence-construction.md)核承接、搭配与标点，借[校准材料](assets/sentence-calibration.md)对照实际修改 |
+| 精简研究报告 | [限定与防御性措辞](references/qualification.md)区分必要条件和重复提醒 |
+| 修改 Wiki、图注、查询记录或给 Agent 的摘录 | [词条与摘录](references/reference-reading.md)核项目用语、单独引用和来源 |
+| 校准行文与标点 | [五篇真实样文](references/punctuation-profiles.md)保留取样范围、测量和句群细读 |
 
 ## 开始使用
 
@@ -78,6 +64,13 @@ git clone https://github.com/Ou-Liu-Red-Sugar/chinese-writing.git (Join-Path $sk
 按专项反馈修订后生成正文，并保留实际草图、审读和修改入口。
 ```
 
+如果只改一段速查资料，可以直接说明读者拿到的是什么。
+
+```text
+使用 $chinese-writing 修订这条图注。读者会从搜索结果直接打开图。
+沿用这份讲义的记号，把图上两端为什么能接起来讲清楚，保留出处。
+```
+
 ## 写作流程
 
 | 阶段 | 实际产物 | 本阶段的工作 |
@@ -115,7 +108,7 @@ git clone https://github.com/Ou-Liu-Red-Sugar/chinese-writing.git (Join-Path $sk
 
 ## Benchmarks
 
-[公开题库](assets/benchmark-cases.json)有 **18道题、54道理解题**，涵盖句序、主干与承担者、标点辖域、详略、数学推导、报告精简、证据身份、必要限定和参考结构。开篇题另覆盖独立进入、承接已有前文及报告读者，核点题、读者需要与后文接续，不将题目数量当作已运行成绩。
+[公开题库](assets/benchmark-cases.json)有 **20 道题、60 道理解题**，涵盖句序、主干与承担者、标点辖域、详略、数学推导、报告精简、证据身份、必要限定和参考结构。新题 `CW-19` 用一份带更正单的月报检验独立查阅，`CW-20` 用一幅图检验读者能否从图注复原两条箭头。
 
 每题分为 `writer_packet` 与 `reviewer_key`：作者取得题目材料；文字首判取得稿件、读者先修与任务，不接收作者意图或答案；专业审查在内容具备后取得判别依据；独立读者只取得成稿、先修与问题。流程遵守、文本质量、读者任务表现和用户认可分别记录。已公开或已见的材料不称为未见测试；仓库没有发布跨模型排名或经过统计验证的通过阈值。使用方式见[校准方法](references/benchmarks.md)和[结果模板](assets/benchmark-report.md)。
 
