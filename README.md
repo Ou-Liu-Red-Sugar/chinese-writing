@@ -1,13 +1,14 @@
 # 中文写作 · Chinese Writing
 
-**2.14.0** 增加了[词条与摘录](references/reference-reading.md)。读者可能按缩写查定义，翻到一张图，也可能把一节笔记单独交给 Agent。怎样让他从这里读懂关键一步，还能核回原文？可以看[矩阵的迹为什么画成圆圈](references/reference-reading.md#解释与署名)，或试着从[一份借阅月报](references/reference-reading.md#单独引用)查回两个容易混淆的数。
+**2.15.0-dev** 区分了写词条和改摘录。写[逆映射词条](references/reference-reading.md#概念词条)时，怎样让读者看出为什么既要单射又要满射？单独改[一则图注](references/reference-reading.md#解释与署名)，怎样让读者看懂矩阵的迹为什么画成圆圈？
 
 | 手头的任务 | 从哪里开始 |
 |---|---|
 | 写教材、学习笔记或技术说明 | [开篇](references/openings.md)与[篇章编排](references/composition.md)安排材料、草图、解释次序和详略 |
 | 修改句子和前后文 | [句子组成](references/sentence-construction.md)核承接、搭配与标点，借[校准材料](assets/sentence-calibration.md)对照实际修改 |
 | 精简研究报告 | [限定与防御性措辞](references/qualification.md)区分必要条件和重复提醒 |
-| 修改 Wiki、图注、查询记录或给 Agent 的摘录 | [词条与摘录](references/reference-reading.md)核项目用语、单独引用和来源 |
+| 新写或改写 Wiki 词条 | [概念词条](references/reference-reading.md#概念词条)与[写作流程](references/workflow.md)安排引言、定义、例子和图。检查[定义和命名](references/sentence-construction.md#定义和命名)的中文写法 |
+| 只校订图注、查询记录或给 Agent 的摘录 | [词条与摘录](references/reference-reading.md)核项目用语、单独引用和来源 |
 | 校准行文与标点 | [五篇真实样文](references/punctuation-profiles.md)保留取样范围、测量和句群细读 |
 
 ## 开始使用
@@ -108,7 +109,7 @@ git clone https://github.com/Ou-Liu-Red-Sugar/chinese-writing.git (Join-Path $sk
 
 ## Benchmarks
 
-[公开题库](assets/benchmark-cases.json)有 **20 道题、60 道理解题**，涵盖句序、主干与承担者、标点辖域、详略、数学推导、报告精简、证据身份、必要限定和参考结构。新题 `CW-19` 用一份带更正单的月报检验独立查阅，`CW-20` 用一幅图检验读者能否从图注复原两条箭头。
+[公开题库](assets/benchmark-cases.json)有 **22 道题、66 道理解题**，涵盖句序、主干与承担者、标点辖域、详略、数学推导、报告精简、证据身份、必要限定和参考结构。`CW-19` 与 `CW-20` 检查单独查阅的效果。`CW-21` 用商集上的映射检验条件的来由与交换图的位置，`CW-22` 用平均成交单价检验从算例到一般公式的过渡。
 
 每题分为 `writer_packet` 与 `reviewer_key`：作者取得题目材料；文字首判取得稿件、读者先修与任务，不接收作者意图或答案；专业审查在内容具备后取得判别依据；独立读者只取得成稿、先修与问题。流程遵守、文本质量、读者任务表现和用户认可分别记录。已公开或已见的材料不称为未见测试；仓库没有发布跨模型排名或经过统计验证的通过阈值。使用方式见[校准方法](references/benchmarks.md)和[结果模板](assets/benchmark-report.md)。
 
