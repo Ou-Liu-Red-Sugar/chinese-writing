@@ -1,31 +1,34 @@
 ---
 name: chinese-writing
-description: 为中文教材、notebook、技术说明和研究报告组织材料、编排详略、形成近成稿草图并完成正文；也用于修改中文词条、图注、速查资料和供 Agent 读取的摘录，核对术语、句法、标点、证据与限定。普通事实问答或聊天不启动完整文章流程，文学创作按用户指定声音另定。
+description: 新写或改写中文教材、学习笔记、Wiki 词条、技术说明和研究报告。组织材料与推导，安排图文，审读中文句法、术语和依据。也可单独修改图注、速查资料和供 Agent 查阅的摘录。普通事实问答或聊天不启动完整文章流程，文学创作按用户指定声音另定。
 metadata:
-  version: "2.14.0"
+  version: "2.15.0-dev"
   repository: "https://github.com/Ou-Liu-Red-Sugar/chinese-writing"
 ---
 
 # 中文写作
 
-先看读者会从哪里读起。修改一处术语、图注或已有摘录时，核对项目里已有的名称和符号，补足理解这一步所缺的关系。读者会单独查一项时，按[词条与摘录](references/reference-reading.md)从检索词读到原文和出处。
+先看用户要改什么，也看读者会从哪里读起。新写或改写讲解概念的 Wiki 词条，通读本条已有材料，按[写作流程](references/workflow.md)和[概念词条](references/reference-reading.md#概念词条)安排全篇。用户或项目要求改稿按重写处理时，即使批注只圈出引言中的一句，也要重新考察全篇。核读范围可以宽于改动范围，保留合用的原文。
+
+明确只校订错字或个别术语时，核对相关的前后文。单改图注或摘录，还要把读者会[单独引用](references/reference-reading.md#单独引用)的片段取出来读。
 
 新写或实质改写整篇文章，从第0版组织全篇文气。用图、表或思想说明安排怎样起意、承接、转进和合拢，将读者认识的推进与材料、详略、节奏和语气放在一起。第1版才落实到段落、真实衔接句和标点，中间说明暂不展开。后续修正这份骨架，建稳后再填正文。修改次数取决于实际问题，“四五轮”不表示固定次数。真实草图、针对相应版本的反馈和实际修订先于验收，一次写出的全文不能自行标为最终草图。
 
 ## 开始
 
-先读本次任务的用户要求和项目约定，确定是学习笔记、教材讲解、说明文章、研究报告还是参考记录。学习笔记和带读型教材按[作者引导](references/sentence-construction.md#6-教材语气与作者引导)建立作者与读者共同观察、比较和推理的讲述关系。明确对象、读者已有认识、文章需完成的事情、材料与改动范围、时间或调用预算。用户只要求讨论、理解材料或审读时，停在相应职责，不自行写文件或启动批量生产。
+先读本次任务的用户要求和项目约定，确定是学习笔记、教材讲解、说明文章、概念词条、研究报告还是参考记录。学习笔记和带读型教材按[作者引导](references/sentence-construction.md#6-教材语气与作者引导)建立作者与读者共同观察、比较和推理的讲述关系。明确对象、读者已有认识、文章需完成的事情、材料与改动范围、时间或调用预算。用户只要求讨论、理解材料或审读时，停在相应职责，不自行写文件或启动批量生产。
 
 资料工作分[取材与深挖](references/workflow.md#取材与深挖)。取材服务第0版和第1版草图，允许粗读概述、摘要、必要定义与短片段，找到可表现题意的关系和例子；够安排主线与呈现就停止，不提前逐表取数、校口径或核算。第1版正式交出并通过阶段接收后，再按草图需要深挖资料。早期用概要及需求占位，不预填未经核实的结论；委派他人也沿用这一深度边界。
 
-新写或实质改写读 [写作 workflow](references/workflow.md)。用 [篇章编排](references/composition.md) 安排全篇；第0版选择入口时实际使用[从标题组织开头](references/openings.md)，先把题意、读者已有认识与第一项材料接起来。第1版生成前再按 [方法调用与专项检查](references/specialist-checks.md) 落实章节和 [句子组成](references/sentence-construction.md)。组句先定主干与承担者，再按[句群重组方法](references/sentence-construction.md#从分句关系重组句群)核相邻信息的关系、前句留下的阅读期待及后句怎样承接，安排句序、层级、措辞和标点。留意“首先、会、就、还、已经”等小词承担的顺序、情态和进展；不能因事实仍能辨认就删去其作用。[常用衔接表达](references/sentence-construction.md#常用衔接表达)按关系提供替换候选，并处理重复设定；选择时保持语义、句法与语气。中间说明写实或骨架修订后，再按[标点与句界方法](references/sentence-construction.md#7-标点与第1版的交付)核实际成稿，不把占位阶段的停顿当作定稿。精简报告或处理谨慎表述，再读 [限定与防御性措辞](references/qualification.md)。局部开篇改稿调用开篇方法并连同后文处理，不启动整篇生产流程；其他局部改句读取对应方法。
+新写或实质改写读 [写作 workflow](references/workflow.md)。用 [篇章编排](references/composition.md) 安排全篇；第0版选择入口时实际使用[从标题组织开头](references/openings.md)，先把题意、读者已有认识与第一项材料接起来。第1版生成前再按 [方法调用与专项检查](references/specialist-checks.md) 落实章节和 [句子组成](references/sentence-construction.md)。组句先定主干与承担者，再按[句群重组方法](references/sentence-construction.md#从分句关系重组句群)核相邻信息的关系、前句留下的阅读期待及后句怎样承接，安排句序、层级、措辞和标点。留意“首先、会、就、还、已经”等小词承担的顺序、情态和进展；不能因事实仍能辨认就删去其作用。[常用衔接表达](references/sentence-construction.md#常用衔接表达)按关系提供替换候选，并处理重复设定；选择时保持语义、句法与语气。中间说明写实或骨架修订后，再按[标点与句界方法](references/sentence-construction.md#7-标点与第1版的交付)核实际成稿，不把占位阶段的停顿当作定稿。精简报告或处理谨慎表述，再读 [限定与防御性措辞](references/qualification.md)。确属局部改句时读取对应方法。改开头还要连读后文。若需重排全文的讲解次序或补出主要推导，按实质改写处理，仍须遵守用户限定的改动范围。
 
 | 工作 | 实际采用的资源 |
 |---|---|
 | 教材、notebook、技术说明 | workflow；编排与句法；[草图模板](assets/article-sketch.md)。技术文档定稿或局部排版时再用[成稿校对](references/technical-document-style.md)核标题、术语、混排、数字及来源 |
 | 第1版生成及其后的骨架修订 | [方法调用与专项检查](references/specialist-checks.md)：第1版按方法作安排，后续由文字审读与专业审查分别核具体问题 |
 | 句子主干、语序、复句、标点及教材语气 | [句子组成](references/sentence-construction.md)，其中[伪承接检查](references/sentence-construction.md#承接关系与伪承接)核关系是否有据，[搭配核对](references/sentence-construction.md#搭配核对)核主干与共用成分；[用户示范与改句对照](assets/sentence-calibration.md) |
-| Wiki、图注、速查和 Agent 摘录 | [词条与摘录](references/reference-reading.md)核名称、解释与引用。单独读一次实际交付的片段，再核回原文 |
+| 概念词条 | [写作流程](references/workflow.md)、[概念词条](references/reference-reading.md#概念词条)与[定义和命名](references/sentence-construction.md#定义和命名)。沿例子核条件的来由和图文次序，再从检索入口核定义和出处 |
+| 图注、速查和 Agent 摘录 | [词条与摘录](references/reference-reading.md)核名称、解释与引用。单独读实际交付的片段，再核回原文 |
 | 研究报告、局部更新、决策摘要 | workflow；限定与防御性措辞；[精简报告模板](assets/concise-report.md)；调用项目的研究内容要求 |
 | Chat 参与材料阅读、草图、复核或局部填充 | [Chat 协作](references/chat-collaboration.md)；[交接模板](assets/chat-handoff.md) |
 | 写作校准、版本对照、用户改稿学习 | [Benchmarks](references/benchmarks.md)；[公开题库](assets/benchmark-cases.json)；[评测报告](assets/benchmark-report.md) |
